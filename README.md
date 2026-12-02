@@ -1,3 +1,7 @@
+```ansi
+ [1;36m       _,met\$\$\$\[gg.           [1;34musername [0m@ [1;34mgithub [0m  [1;36m    ,g\]\$\$\$\$\$\$\$\$\$\$\$\$\$P.        [0m---------------
+ [1;36m  ,g\[P"     """Y\].".         [1;34mOS: [0m Linux / Arch
+```
  [1;36m       _,met$$$$$gg.           [1;34musername [0m@ [1;34mgithub [0m
  [1;36m    ,g$$$$$$$$$$$$$$$P.        [0m---------------
  [1;36m  ,g$$P"     """Y$$.".         [1;34mOS: [0m Linux / Arch / macOS
